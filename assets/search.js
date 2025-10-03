@@ -60,12 +60,9 @@ function SearchCheck() {
 var Start = document.getElementById("Start").value
 var StartText = document.getElementById("StartText")
 var SlutText = document.getElementById("SlutText")
-var Slut = document.getElementById("Slut").value
    
     console.log(Start)
     StartText.innerText = Start;
-    console.log(Slut)
-    SlutText.innerText = Slut;
 
 
 }

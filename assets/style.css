@@ -2,6 +2,16 @@
 body, main {
   margin: 0;
   padding: 0;
+
+  width: 910px;
+  height: 400px;
+  overflow-x: hidden;
+}
+
+#SettingId {
+  margin: 5px;
+  background-color: rgb(255, 217, 0);
+  color: rgb(0, 0, 0);
 }
 
 #logo {
@@ -55,7 +65,36 @@ main div#home h2 {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  border-radius: 10px;
+  font-size: large;
+  background-image: linear-gradient(to right, rgb(138, 148, 112), rgb(216, 216, 216));
 }
+
+#DivBody {
+    background-image: linear-gradient(to top, rgb(227, 223, 25), rgb(197, 154, 13));
+
+}
+
 #modal.hidden {
   display: none;
 }/*# sourceMappingURL=style.css.map */
+
+.StationHeader {
+  max-width: 80px;
+width: 80px;
+color: rgb(255, 255, 255);
+
+}
+
+.StartStation {
+max-width: 45px;
+width: 50px;
+color: rgb(0, 255, 51);
+}
+
+.EndStation {
+max-width: 40px;
+width: 50px;
+color: rgb(255, 0, 0);
+
+}
